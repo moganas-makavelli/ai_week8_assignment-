@@ -1,0 +1,87 @@
+{
+  "assignment_section": "Week 8 - AI Agents",
+  "version": "1.0",
+  "created_by": "Morgan Omondi",
+  "date_created": "2025-12-02",
+  "agent_definition": {
+    "agent_name": "SmartTaskPlanner",
+    "description": "An intelligent agent that plans, prioritizes, and executes tasks in a dynamic environment using goal-based reasoning.",
+    "agent_type": "Goal-Based Agent",
+    "environment_type": "Partially Observable, Deterministic, Dynamic, Sequential",
+    "rationality": "The agent selects actions that maximize task completion efficiency while minimizing resource usage."
+  },
+  "architecture": {
+    "perception": {
+      "inputs": [
+        "User task list",
+        "Task deadlines",
+        "Available time",
+        "Task dependencies",
+        "Environmental constraints"
+      ]
+    },
+    "reasoning": {
+      "methods": [
+        "Goal decomposition",
+        "Priority scoring",
+        "Constraint checking",
+        "Heuristic-based decision making"
+      ]
+    },
+    "actions": [
+      "Generate optimized task schedule",
+      "Reorder tasks based on updated information",
+      "Alert user of urgent tasks",
+      "Execute automated tasks (if allowed)"
+    ]
+  },
+  "decision_model": {
+    "goal_function": "Maximize task completion and minimize missed deadlines",
+    "priority_formula": {
+      "description": "Weighted heuristic for scoring tasks",
+      "formula": "(deadline_weight * urgency) + (importance_weight * importance_score) - (difficulty_weight * difficulty)"
+    },
+    "default_weights": {
+      "deadline_weight": 0.5,
+      "importance_weight": 0.3,
+      "difficulty_weight": 0.2
+    }
+  },
+  "example_input": {
+    "tasks": [
+      {
+        "task_id": 1,
+        "title": "Write assignment",
+        "deadline": "2025-12-05",
+        "importance": 5,
+        "difficulty": 3
+      },
+      {
+        "task_id": 2,
+        "title": "Prepare presentation slides",
+        "deadline": "2025-12-03",
+        "importance": 4,
+        "difficulty": 2
+      }
+    ]
+  },
+  "example_output": {
+    "optimized_plan": [
+      {
+        "task_id": 2,
+        "execution_order": 1,
+        "reason": "Earlier deadline and lower difficulty"
+      },
+      {
+        "task_id": 1,
+        "execution_order": 2,
+        "reason": "Later deadline but high importance"
+      }
+    ]
+  },
+  "metadata": {
+    "license": "MIT",
+    "intended_use": "Educational assignment submission for Week 8",
+    "repository": "https://github.com/moganas-makavelli/ai_week8_assignment-"
+  }
+}
